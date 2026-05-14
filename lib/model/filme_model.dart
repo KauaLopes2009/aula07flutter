@@ -9,5 +9,5 @@ class Filme {
     required this.sinopse,
     required this.anoLancamento,
     required this.imdb
-  })
+  });
 }
